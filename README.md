@@ -1,12 +1,13 @@
-## TLS Demo Map App
+![App Screenshot](https://raw.githubusercontent.com/muratozturk5/TLSDemoMapsApp/refs/heads/main/screenshots/banner_image.png)
+
+## TLS Demo Maps App
 
 Android (Kotlin) ile geliştirilen, Google Maps üzerinde çalışan ve modern Android mimari bileşenleri (Jetpack Compose, Hilt, Coroutines, Retrofit) kullanan bir örnek uygulama. 
 TLS Yazılım firması için geliştirilen demo uygulama harita üzerinden başlangıç ve bitiş noktalarını seçip sonrasında o noktalar arasında bir yol çizer ve kullanıcının bu yol üzerinde hareketini simule eder.
 
 ### Özellikler
-- **Google Maps entegrasyonu**: Harita görüntüleme, işaretçiler ve Compose ile UI.
-- **Güvenli ağ iletişimi**: Retrofit + (OkHttp) ile TLS odaklı yapılandırma (örnek akışlar).
-- **Modern Android yığını**: Jetpack Compose, Material 3, Hilt DI, Coroutines.
+- **Google Maps entegrasyonu**: Harita görüntüleme, işaretçiler ve Compose ile UI, kullanıcı hareket takibi.
+- **Modern Android mimarisi**: Jetpack Compose, Material 3, Hilt DI, Coroutines.
 
 ### Gereksinimler
 - Android Studio Koala+ veya daha güncel
@@ -40,6 +41,7 @@ MAPS_API_KEY=YOUR_GOOGLE_MAPS_API_KEY
 ### Mimari ve Teknolojiler
 - Dil: Kotlin
 - UI: Jetpack Compose, Material 3, Maps Compose
+- Architecture: MVI
 - DI: Hilt
 - Ağ: Retrofit (+ GSON converter, Logging Interceptor)
 - Eşzamanlılık: Kotlin Coroutines
