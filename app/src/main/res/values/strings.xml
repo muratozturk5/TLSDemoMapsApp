@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">TLS Demo Map App</string>
+    <string name="user">Kullanıcı</string>
+    <string name="set_origin">Başlangıç Noktası Ekle</string>
+    <string name="set_destination">Bitiş Noktası Ekle</string>
+    <string name="draw_path">Yolu Çiz</string>
+    <string name="clear_map">Yolu Sil</string>
+    <string name="stop_ride">Sürüşü Bitir</string>
+    <string name="start_ride">Sürüşe Başla</string>
+    <string name="follow_user">Takip Et</string>
+    <string name="free_camera">Serbest Kamera</string>
+    <string name="origin">Başlangıç Noktası</string>
+    <string name="destination">Destination</string>
+    <string name="lat_lng">Lat: 1%s Lng: 2%s</string>
+    <string name="user_name">Murat ÖZTÜRK</string>
+    <string name="error_occurred">Error Occurred While Get Directions</string>
+</resources>
