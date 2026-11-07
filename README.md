@@ -1,4 +1,4 @@
-![App Screenshot](https://raw.githubusercontent.com/muratozturk5/TLSDemoMapsApp/refs/heads/main/screenshots/banner_image.png)
+![App Screenshot](https://raw.githubusercontent.com/muratozturkdev/TLSDemoMapsApp/refs/heads/main/screenshots/banner_image.png)
 
 ## TLS Demo Maps App
 
